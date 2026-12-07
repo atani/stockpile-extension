@@ -24,6 +24,6 @@
   "homepage": "https://github.com/atani/stockpile-extension#readme",
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
-    "puppeteer": "^25.0.4"
+    "puppeteer": "^26.0.0"
   }
 }
